@@ -2,13 +2,13 @@
   "passed": true,
   "publicEntries": 7,
   "internalInterfaces": 13,
-  "referencesChecked": 243,
+  "referencesChecked": 247,
   "englishInstructionAndDefaultAssetScan": "passed",
   "lockedAssets": "passed",
   "javascriptSyntax": "passed",
   "semanticTranslationReview": "see docs/translation-review.md",
   "realPaperTeaching": "not tested",
-  "browserVisualQA": "No viewer changes in v1.7.1; no actual translated-figure/document render performed in this skill-maintenance task.",
+  "browserVisualQA": "No viewer changes or new visual output in v1.7.2; no actual paper-answer generation evaluation performed.",
   "unitTests": {
     "passed": 70,
     "failed": 0
@@ -21,7 +21,7 @@
   "conceptCoverage": "Source-to-map and three independent detail-view curation contracts; no completeness claim or rebuild of an existing private paper",
   "detailNarrativeReview": "Written review includes motivated small-topic headings, current-task/stakes/source leads, manageable delivery, source-based required/optional labels, calibrated inference and concise-mode scope. No independent live-paper teaching evaluation executed.",
   "translationReview": "Written contract reviewed for faithful source content/order, page/paragraph/sentence alignment, source-like readable layout, authentic figures with localized labels and authors-only caption translation, exact continuation and independent completion; no actual paper/image translation or document render executed.",
-  "version": "1.7.1",
+  "version": "1.7.2",
   "portableArchive": {
     "format": "paper-map-history",
     "formatVersion": 1,
@@ -47,7 +47,7 @@
     "formalSkillValidation": 20,
     "packageAndReferences": "passed",
     "installation": "passed: seven entry bodies/references and all 91 shared interface files match the source package",
-    "scope": "Instruction-only translation patch; unit results retained from v1.7.0 and renderer/runtime results from v1.6.0. No wording-matching behavioral tests or real-image/document validation claimed."
+    "scope": "Instruction-only semantic-scope patch; Python unit results retained from v1.7.0 and JavaScript runtime results from v1.6.0. Written review cases do not constitute generated-answer tests."
   },
   "mapOpening": {
     "serviceHealth": "Historical v1.4.1 check; no new viewer opened for this skill-only release",
@@ -194,5 +194,18 @@
     "priority": "Complete faithful content and legibility before exact pagination; preserve source-page mapping and record unavoidable layout deviations",
     "checks": "Content coverage, source alignment and rendered layout are separate completion checks",
     "actualDocumentRender": "not performed"
+  },
+  "meaningScope": {
+    "layers": [
+      "established disciplinary definition",
+      "author-local definition or context-inferred usage",
+      "actual implementation or measurement"
+    ],
+    "response": "Answer at the requested scope; explain relevant differences and connection without forcing a long template for every term",
+    "sources": "Paper-local meaning/procedure retains actual locators and qualifiers; background has a separate source basis; inferred usage and unreported details retain uncertainty",
+    "memoryAndMap": "General definition separate from studyRole/scoped facets; preserve referent identity and distinguish genuinely different objects",
+    "translation": "Preserve author wording; indispensable clarification separate from author text",
+    "writtenReview": "Six hypothetical cases in docs/meaning-scope-cases.md",
+    "liveGeneratedAnswerEvaluation": "not performed"
   }
 }

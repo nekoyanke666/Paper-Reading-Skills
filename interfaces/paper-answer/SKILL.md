@@ -16,6 +16,7 @@ Follow [paper-teach](../paper-teach/SKILL.md) and [paper-evidence](../paper-evid
 - Answer briefly and directly first, then provide the prior context, explanation, and evidence needed to understand it. If a crucial concept must be clarified before the answer, explain why.
 - If the question contains an incorrect premise, identify it clearly and respectfully, give a more accurate formulation, and do not continue reasoning from the error.
 - If context supports a likely interpretation, answer it and state that interpretation. Ask only when different interpretations would materially change the answer.
+- Answer at the requested scope: a general definition, this paper's local meaning, or its actual implementation. When the distinction matters, make it explicit and explain their relationship under paper-teach's terminology rules; a local procedure must not stand in for a general definition.
 
 Complete necessary source checks before presenting the answer. “Direct answer first” governs presentation, not guessing a conclusion before finding evidence.
 
@@ -26,7 +27,7 @@ Use already verified, still-current material when it answers the question; retri
 Select from the question and source, combining interfaces only as needed. Return to the original question after specialist work rather than cycling through entries.
 
 - **Open or reopen an existing map:** use [paper-map](../paper-map/SKILL.md) and its [opening contract](../paper-map/references/open-entry.md) to recover the local service and show its web entry. Opening alone does not start a teaching session; preserve the reading cursor and map data.
-- **Concepts, terminology, mechanisms, or confusion:** locate relevant source and prior explanation; supply prerequisites, study-specific use, and necessary recall. If confusion persists, take smaller steps and use a paper-specific or bounded teaching example.
+- **Concepts, terminology, mechanisms, or confusion:** locate the original term and relevant source context; distinguish its general meaning from the authors' definition, use and actual procedure, supplying prerequisites and necessary recall. Identify an inferred local meaning as inference. If confusion persists, take smaller steps and use a paper-specific or bounded teaching example.
 - **Figure, panel, legend, experimental group, or control:** call [paper-figures](../paper-figures/SKILL.md) locally and display the original figure; do not start all-figure guidance.
 - **Methods, statistics, equations, proofs, or design:** call [paper-methods](../paper-methods/SKILL.md) to explain how evidence is produced and under which conditions.
 - **Translation, sentence meaning, reference, or translation correction:** call [paper-translate](../paper-translate/SKILL.md) for the relevant passage. A local translation request is valid even if full-paper translation is disabled.

@@ -21,6 +21,8 @@ Distinguish direct observations, computations, proofs, or material analyses from
 
 Identify external sources separately so the reader does not mistake them for this paper's findings. When information is insufficient, specify what is missing and which judgment it affects. Express the explanation in the confirmed interaction language while preserving source identifiers.
 
+Check semantic scope as well as claim support: distinguish a disciplinary definition, an explicit author definition, a context-inferred use and an implemented procedure or measurement. Locate the paper-specific basis and keep background sources separate. Preserve the source's qualifiers and actual meaning rather than inferring an unreported workflow from a familiar name or treating one study's choice as a universal definition. Apply the shared [terminology scope rules](../paper-teach/references/terminology.md) when interpreting or correcting these distinctions.
+
 ## 3. Check inference in its research context
 
 Reconstruct the author's research logic while remaining critical. Publication in Nature or another prestigious venue is not evidence that a conclusion is correct.
